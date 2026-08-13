@@ -488,13 +488,14 @@
   </form>
 </div>
 
-<!-- local installs (npm i gsap lenis matter-js) — no CDN dependency -->
-<script src="node_modules/gsap/dist/gsap.min.js"></script>
-<script src="node_modules/gsap/dist/ScrollTrigger.min.js"></script>
-<script src="node_modules/gsap/dist/SplitText.min.js"></script>
-<script src="node_modules/gsap/dist/Flip.min.js"></script>
-<script src="node_modules/lenis/dist/lenis.min.js"></script>
-<script src="node_modules/matter-js/build/matter.min.js"></script>
+<!-- CDN builds, pinned to the versions in package.json (gsap 3.15.0 · lenis 1.3.26 · matter-js 0.20.0).
+     node_modules is gitignored, so local paths 404 once deployed. -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/Flip.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script>
 <script src="main.js"></script>
 </body>
 </html>
