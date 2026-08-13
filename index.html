@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kino — the reference engine for people who think in pictures</title>
+<meta name="description" content="Kino is a visual search engine for art departments, directors and designers. Search a million frames by feeling, build boards, and pitch with pictures.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Font substitutes: reference used proprietary "Swizzy" (display) + "PP Neue Montreal Mono" (labels). -->
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ══ NAV ══ -->
+<header class="nav" id="nav">
+  <nav class="nav-inner" aria-label="Primary">
+    <a class="nav-link nav-home is-active" href="#main">
+      <svg class="nav-caret" viewBox="0 0 8 10" aria-hidden="true"><path d="M0 0l8 5-8 5z"/></svg>
+      HOME
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="#product">PRODUCT</a>
+      <a class="nav-link" href="#pricing">PRICING</a>
+      <a class="nav-link" href="#journal">JOURNAL</a>
+    </div>
+    <div class="nav-end">
+      <a class="nav-link" href="#login">LOG-IN</a>
+      <a class="nav-btn" href="#signup">SIGN-UP</a>
+    </div>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navPanel">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+  </nav>
+  <div class="nav-panel" id="navPanel" hidden>
+    <a href="#product">PRODUCT</a>
+    <a href="#pricing">PRICING</a>
+    <a href="#journal">JOURNAL</a>
+    <a href="#login">LOG-IN</a>
+    <a class="nav-btn" href="#signup">SIGN-UP</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ══ HERO ══ -->
+<section class="hero">
+  <div class="hero-top">
+    <h1 class="wordmark" data-split>Kino</h1>
+    <div class="hero-aside">
+      <p class="hero-tag">
+        <span class="line"><span>A visual memory bank.</span></span>
+        <span class="line"><span>Made for art departments.</span></span>
+        <span class="line"><span>Built for people who pitch.</span></span>
+      </p>
+      <a class="cta" href="#signup">
+        <span class="cta-thumb">
+          <img src="assets/avatar-cta.jpg" alt="" loading="lazy" onerror="this.remove()">
+        </span>
+        <span class="cta-label">START FREE</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- floating collage on graph paper -->
+  <div class="collage grid-paper" id="collage">
+    <!-- decorative shapes, idle-floated by GSAP -->
+    <span class="decor decor-circle d-a" aria-hidden="true"></span>
+    <span class="decor decor-eye d-b" aria-hidden="true"><i></i></span>
+    <span class="decor decor-grid d-c" aria-hidden="true"></span>
+    <figure class="thumb t1" data-depth=".18" data-label="03:41"><img src="assets/still-01.jpg" alt="A lone rider crossing a salt flat at dawn" loading="lazy" onerror="this.closest('.thumb').classList.add('is-empty');this.remove()"></figure>
+    <figure class="thumb t2" data-depth=".34" data-label="01:12"><img src="assets/still-02.jpg" alt="Two figures silhouetted in a doorway of hard light" loading="lazy" onerror="this.closest('.thumb').classList.add('is-empty');this.remove()"></figure>
+    <figure class="thumb t3" data-depth=".10" data-label="00:58"><img src="assets/still-03.jpg" alt="A red corridor lit by a single practical lamp" loading="lazy" onerror="this.closest('.thumb').classList.add('is-empty');this.remove()"></figure>
+    <figure class="thumb t4" data-depth=".26" data-label="02:07"><img src="assets/still-04.jpg" alt="Close crop of hands adjusting a costume collar" loading="lazy" onerror="this.closest('.thumb').classList.add('is-empty');this.remove()"></figure>
+    <figure class="thumb t5" data-depth=".42" data-label="04:20"><img src="assets/still-05.jpg" alt="A swimmer suspended in green water" loading="lazy" onerror="this.closest('.thumb').classList.add('is-empty');this.remove()"></figure>
+    <figure class="thumb t6" data-depth=".16" data-label="00:33"><img src="assets/still-06.jpg" alt="A neon-lit diner window in the rain" loading="lazy" onerror="this.closest('.thumb').classList.add('is-empty');this.remove()"></figure>
+    <figure class="thumb t7" data-depth=".30" data-label="05:02"><img src="assets/still-07.jpg" alt="A wide field with a distant figure walking" loading="lazy" onerror="this.closest('.thumb').classList.add('is-empty');this.remove()"></figure>
+    <figure class="thumb t8" data-depth=".22" data-label="01:47"><img src="assets/still-08.jpg" alt="Portrait lit by amber sunset through a car window" loading="lazy" onerror="this.closest('.thumb').classList.add('is-empty');this.remove()"></figure>
+  </div>
+</section>
+
+<!-- ══ BRANDS ══ -->
+<section class="brands">
+  <h2 class="eyebrow center" data-scramble>TRUSTED BY STUDIOS THAT SET THE TONE</h2>
+  <div class="marquee" aria-label="Selected clients">
+    <div class="marquee-track" id="marqueeTrack">
+      <span class="logo logo-a">NORTHBOUND</span>
+      <span class="logo logo-b">Vantage</span>
+      <span class="logo logo-c">ATELIER<em>9</em></span>
+      <span class="logo logo-d">Marrow</span>
+      <span class="logo logo-e">KODA</span>
+      <span class="logo logo-b">Silverline</span>
+      <span class="logo logo-f">PALOMA</span>
+      <span class="logo logo-d">Fieldnote</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ INTRO / STATEMENT ══ -->
+<section class="intro" id="product">
+  <p class="eyebrow">WHAT IS KINO</p>
+  <h2 class="statement" data-lines>
+    A shared vocabulary for visual ideas — built on the deepest archive of the moving image.
+  </h2>
+
+  <!-- masonry archive grid -->
+  <div class="archive">
+    <div class="archive-bar">
+      <span class="mono">SHOWING 20 <svg class="chev" viewBox="0 0 10 6" aria-hidden="true"><path d="M0 0h10L5 6z"/></svg> OF 12,940</span>
+      <span class="mono dim">GRID</span>
+    </div>
+    <div class="archive-grid" id="archiveGrid">
+      <figure class="cell tall"><img src="assets/still-09.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-10.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-11.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell wide"><img src="assets/still-12.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-13.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-14.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell tall"><img src="assets/still-15.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-16.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-17.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-18.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell wide"><img src="assets/still-19.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-20.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-21.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell tall"><img src="assets/still-22.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-23.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+      <figure class="cell"><img src="assets/still-24.jpg" alt="" loading="lazy" onerror="this.closest('.cell').classList.add('is-empty');this.remove()"></figure>
+    </div>
+  </div>
+
+</section>
+
+<!-- ══ PINNED HORIZONTAL BLOCK ══════════════════════════════
+     Mirrors the reference's .intro-horizontal-block: three
+     full-viewport slides travelling sideways while the section
+     is pinned. Slide 1 is a live physics stage, 2 and 3 are copy.
+     ══════════════════════════════════════════════════════════ -->
+<section class="hscroll" id="hscroll">
+  <div class="hscroll-viewport">
+    <div class="hscroll-track" id="htrack">
+
+      <!-- slide 1 — physics stage -->
+      <div class="hslide slide-physics">
+        <div class="physics-stage" id="physicsStage">
+          <span class="shape sq-grid" aria-hidden="true"></span>
+          <span class="shape circle" aria-hidden="true"></span>
+          <span class="shape eye" aria-hidden="true"><i></i></span>
+          <span class="shape tri" aria-hidden="true"></span>
+          <span class="shape circle lg" aria-hidden="true"></span>
+          <span class="shape sq-grid yellow" aria-hidden="true"></span>
+          <span class="shape eye yellow sm" aria-hidden="true"><i></i></span>
+
+          <span class="bubble">420K videos</span>
+          <span class="bubble">6.1K films</span>
+          <span class="bubble is-hero">1.8M stills</span>
+          <span class="bubble">180K animation</span>
+          <span class="bubble">6K music videos</span>
+          <span class="bubble">2.4K series</span>
+          <span class="bubble">18K spots</span>
+        </div>
+      </div>
+
+      <!-- slide 2 — the archive -->
+      <div class="hslide slide-copy">
+        <div class="hslide-inner">
+          <p class="eyebrow">THE ARCHIVE</p>
+          <h2 class="mega" data-lines>Dive into the<br>deepest visual<br>library anywhere.</h2>
+          <p class="lede">Every frame indexed by light, lens, palette and mood — not by a filename someone typed in 2009.</p>
+        </div>
+      </div>
+
+      <!-- slide 3 — the platform -->
+      <div class="hslide slide-copy grid-paper">
+        <span class="ghost-chip" aria-hidden="true">SEARCH ⌘/</span>
+        <div class="hslide-inner">
+          <p class="eyebrow">THE PLATFORM</p>
+          <h2 class="mega" data-lines>Search by feeling.<br>Find by frame.</h2>
+          <div class="title-foot">
+            <p class="lede">For the ones who think in stills, argue in moodboards, and pitch with pictures.</p>
+            <a class="btn-solid" href="#pricing">LEARN ABOUT PRICING</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══ INTERFACE: SEARCH ══ -->
+<section class="panel">
+  <div class="panel-copy">
+    <h3 class="h-md">Type a mood.<br>Get the frame.</h3>
+    <p class="lede">Describe the light, the lens, the feeling — Kino reads intent, not keywords, and returns frames you'd never have found by title.</p>
+    <a class="link-arrow" href="#product">See it work
+      <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 12L12 2M12 2H4.5M12 2v7.5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+    </a>
+  </div>
+  <div class="panel-media">
+    <div class="window">
+      <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="win-title mono">SEARCH</span>
+      <span class="win-dot" aria-hidden="true"></span>
+    </div>
+    <div class="window-body grid-paper">
+      <!-- ▼ SWAP: drop assets/demo-search.mp4 here (screen capture of the search UI) -->
+      <video class="demo" src="assets/demo-search.mp4" poster="assets/demo-search-poster.jpg"
+             muted loop playsinline preload="none" aria-label="Screen recording of the search interface"></video>
+      <div class="demo-fallback">
+        <span class="chip">low sun, long lens</span>
+        <span class="chip">wet asphalt</span>
+        <span class="chip">single practical</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TITLE: AI TOOLS (green takeover) ══ -->
+<section class="takeover" data-bg="green">
+  <div class="takeover-left grid-paper">
+    <div class="disc">
+      <figure class="disc-img">
+        <img src="assets/tool-still.jpg" alt="A warm backlit portrait of two figures at golden hour" loading="lazy" onerror="this.closest('.disc-img').classList.add('is-empty');this.remove()">
+        <svg class="spark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M26 6l2.4 6.6L35 15l-6.6 2.4L26 24l-2.4-6.6L17 15l6.6-2.4z"/>
+          <path d="M14 22l1.2 3.3L18.5 26l-3.3 1.2L14 30l-1.2-2.8L9.5 26l3.3-.7z"/>
+        </svg>
+      </figure>
+    </div>
+  </div>
+  <div class="takeover-right">
+    <p class="eyebrow invert">AI TOOLS</p>
+    <h2 class="mega invert" data-lines>Tools that<br>keep up<br>with taste.</h2>
+    <p class="lede invert">Tuned for style. Trained on craft.</p>
+  </div>
+</section>
+
+<!-- ══ INTERFACE: GENERATE ══ -->
+<section class="panel reverse">
+  <div class="panel-copy">
+    <h3 class="h-md">Generate &amp; Remix</h3>
+    <p class="lede">An engine built for art direction — blend two references, hold a palette, change the lens, and take a rough idea to a finished frame.</p>
+    <a class="link-arrow" href="#product">Check it out
+      <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 12L12 2M12 2H4.5M12 2v7.5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+    </a>
+    <ul class="chips">
+      <li class="chip-mono">BLEND REFERENCES</li>
+      <li class="chip-mono">BUILD A MAGIC BOARD</li>
+      <li class="chip-mono">APPLY A LOOK</li>
+    </ul>
+  </div>
+  <div class="panel-media">
+    <div class="window">
+      <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="win-title mono">GENERATE</span>
+      <span class="win-dot" aria-hidden="true"></span>
+    </div>
+    <div class="window-body grid-paper">
+      <div class="blend">
+        <figure class="blend-src"><img src="assets/still-02.jpg" alt="" loading="lazy" onerror="this.closest('.blend-src').classList.add('is-empty');this.remove()"></figure>
+        <span class="blend-op" aria-hidden="true">+</span>
+        <figure class="blend-src"><img src="assets/still-05.jpg" alt="" loading="lazy" onerror="this.closest('.blend-src').classList.add('is-empty');this.remove()"></figure>
+        <span class="blend-op" aria-hidden="true">=</span>
+        <figure class="blend-out"><img src="assets/gen-result.jpg" alt="Generated frame blending two references" loading="lazy" onerror="this.closest('.blend-out').classList.add('is-empty');this.remove()"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TITLE: WORKFLOW (orange takeover) ══ -->
+<section class="takeover flip" data-bg="orange">
+  <div class="takeover-left grid-paper">
+    <div class="disc">
+      <span class="shape diamond d1" aria-hidden="true"></span>
+      <span class="shape circle d2" aria-hidden="true"></span>
+      <span class="shape eye d3" aria-hidden="true"><i></i></span>
+    </div>
+  </div>
+  <div class="takeover-right">
+    <p class="eyebrow invert">WORKFLOW</p>
+    <h2 class="mega invert" data-lines>Think out<br>loud,<br>together.</h2>
+    <p class="lede invert">Move from twelve scattered links to one shared wall.</p>
+  </div>
+</section>
+
+<!-- ══ BOARDS ══ -->
+<section class="boards">
+  <div class="boards-head">
+    <h3 class="h-md">Save, Sort &amp; Send</h3>
+    <p class="lede">Collect the frames you love into boards and share them with your team, your client, or the whole internet.</p>
+    <a class="link-arrow" href="#product">Learn more
+      <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 12L12 2M12 2H4.5M12 2v7.5" stroke="currentColor" stroke-width="1.6" fill="none"/></svg>
+    </a>
+  </div>
+
+  <div class="boards-grid">
+    <article class="board">
+      <div class="window"><span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="win-title mono">COLLABORATE</span><span class="win-dot" aria-hidden="true"></span></div>
+      <div class="window-body grid-paper board-canvas">
+        <figure class="pin p1"><img src="assets/still-04.jpg" alt="" loading="lazy" onerror="this.closest('.pin').classList.add('is-empty');this.remove()"><span class="tag">SAVE</span></figure>
+        <figure class="pin p2"><img src="assets/still-11.jpg" alt="" loading="lazy" onerror="this.closest('.pin').classList.add('is-empty');this.remove()"><span class="count">12</span></figure>
+        <figure class="pin p3"><img src="assets/still-16.jpg" alt="" loading="lazy" onerror="this.closest('.pin').classList.add('is-empty');this.remove()"><span class="tag">PORTRAIT</span></figure>
+        <figure class="pin p4"><img src="assets/still-06.jpg" alt="" loading="lazy" onerror="this.closest('.pin').classList.add('is-empty');this.remove()"></figure>
+        <span class="cursor c-orange" aria-hidden="true">
+          <svg viewBox="0 0 12 14"><path d="M0 0l12 6.5-5 1.3L4.4 14z"/></svg><b>Sana</b>
+        </span>
+        <span class="cursor c-green" aria-hidden="true">
+          <svg viewBox="0 0 12 14"><path d="M0 0l12 6.5-5 1.3L4.4 14z"/></svg><b>Noah</b>
+        </span>
+      </div>
+    </article>
+
+    <article class="board board-share">
+      <div class="window"><span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="win-title mono">SHARE</span><span class="win-dot" aria-hidden="true"></span></div>
+      <div class="window-body grid-paper board-canvas">
+        <div class="share-row">
+          <span class="avatar" aria-hidden="true">SN</span>
+          <span class="avatar" aria-hidden="true">NB</span>
+          <span class="avatar" aria-hidden="true">TL</span>
+          <span class="avatar more" aria-hidden="true">+6</span>
+        </div>
+        <div class="share-link mono">kino.to/b/night-drive <span>COPY</span></div>
+        <figure class="pin p5"><img src="assets/still-19.jpg" alt="" loading="lazy" onerror="this.closest('.pin').classList.add('is-empty');this.remove()"></figure>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ══ PRICING ══ -->
+<section class="pricing" id="pricing">
+  <div class="pricing-head">
+    <p class="eyebrow">PRICING</p>
+    <h2 class="mega" data-split-words>Start free. Upgrade when the deck gets big.</h2>
+
+    <!-- Flip-driven billing toggle: .toggle-pill moves between buttons -->
+    <div class="toggle" id="billingToggle" role="group" aria-label="Billing period">
+      <span class="toggle-pill" id="togglePill" aria-hidden="true"></span>
+      <button type="button" class="toggle-opt is-active" data-period="monthly" aria-pressed="true">MONTHLY</button>
+      <button type="button" class="toggle-opt" data-period="yearly" aria-pressed="false">YEARLY <em>−20%</em></button>
+    </div>
+  </div>
+
+  <div class="tiers">
+    <article class="tier">
+      <h3 class="tier-name">Free</h3>
+      <p class="tier-price"><span class="amount" data-monthly="$0" data-yearly="$0">$0</span><span class="per">forever</span></p>
+      <p class="tier-note">For seeing whether it fits how you work.</p>
+      <ul class="tier-list">
+        <li>40 searches a month</li>
+        <li>2 boards</li>
+        <li>Standard resolution exports</li>
+        <li>Community support</li>
+      </ul>
+      <a class="btn-line" href="#signup">START FREE</a>
+    </article>
+
+    <article class="tier is-popular">
+      <span class="tier-flag">MOST POPULAR</span>
+      <h3 class="tier-name">Studio</h3>
+      <p class="tier-price"><span class="amount" data-monthly="$18" data-yearly="$14">$18</span><span class="per">/ month</span></p>
+      <p class="tier-note">The one most art departments land on.</p>
+      <ul class="tier-list">
+        <li>Unlimited searches</li>
+        <li>Unlimited boards + client links</li>
+        <li>Generate &amp; Remix, 300 frames a month</li>
+        <li>4K exports, no watermark</li>
+        <li>Treatment export to PDF</li>
+      </ul>
+      <a class="btn-solid" href="#signup">CHOOSE STUDIO</a>
+    </article>
+
+    <article class="tier">
+      <h3 class="tier-name">Team</h3>
+      <p class="tier-price"><span class="amount" data-monthly="$46" data-yearly="$37">$46</span><span class="per">/ month, 3 seats</span></p>
+      <p class="tier-note">Shared boards, shared vocabulary, one bill.</p>
+      <ul class="tier-list">
+        <li>Everything in Studio</li>
+        <li>3 seats, $12 for each extra</li>
+        <li>Shared team library</li>
+        <li>Comments and version history</li>
+        <li>Priority support, replies within a day</li>
+      </ul>
+      <a class="btn-line" href="#signup">CHOOSE TEAM</a>
+    </article>
+  </div>
+
+  <p class="pricing-foot mono dim">NO CARD FOR THE FREE PLAN · CANCEL FROM THE ACCOUNT PAGE · PRICES IN USD</p>
+</section>
+
+<!-- ══ JOURNAL ══ -->
+<section class="journal" id="journal">
+  <div class="journal-head">
+    <p class="eyebrow">JOURNAL</p>
+    <h2 class="h-md">Notes on looking at things.</h2>
+    <div class="filters" role="group" aria-label="Filter posts by topic">
+      <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter" data-filter="craft" aria-pressed="false">Craft</button>
+      <button type="button" class="filter" data-filter="archive" aria-pressed="false">Archive</button>
+      <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI</button>
+      <button type="button" class="filter" data-filter="studio" aria-pressed="false">Studio</button>
+    </div>
+  </div>
+
+  <div class="posts" id="posts">
+    <article class="post" data-topic="craft">
+      <a class="post-media" href="#"><img src="assets/still-17.jpg" alt="" loading="lazy" onerror="this.closest('.post-media').classList.add('is-empty');this.remove()"></a>
+      <p class="post-meta mono">CRAFT · 14 MAR</p>
+      <h3 class="post-title"><a href="#">What a colour script actually solves</a></h3>
+      <p class="post-by">Camille Rousseau</p>
+    </article>
+
+    <article class="post" data-topic="archive">
+      <a class="post-media" href="#"><img src="assets/still-09.jpg" alt="" loading="lazy" onerror="this.closest('.post-media').classList.add('is-empty');this.remove()"></a>
+      <p class="post-meta mono">ARCHIVE · 6 DAYS AGO</p>
+      <h3 class="post-title"><a href="#">The lost art of the contact sheet</a></h3>
+      <p class="post-by">Marco Bianchi</p>
+    </article>
+
+    <article class="post" data-topic="archive">
+      <a class="post-media" href="#"><img src="assets/still-21.jpg" alt="" loading="lazy" onerror="this.closest('.post-media').classList.add('is-empty');this.remove()"></a>
+      <p class="post-meta mono">ARCHIVE · 2 FEB</p>
+      <h3 class="post-title"><a href="#">We indexed 12,000 night exteriors — here is what they have in common</a></h3>
+      <p class="post-by">Priya Nair</p>
+    </article>
+
+    <article class="post" data-topic="studio">
+      <a class="post-media" href="#"><img src="assets/still-11.jpg" alt="" loading="lazy" onerror="this.closest('.post-media').classList.add('is-empty');this.remove()"></a>
+      <p class="post-meta mono">STUDIO · 3 WEEKS AGO</p>
+      <h3 class="post-title"><a href="#">Stop sending clients a link to your Pinterest</a></h3>
+      <p class="post-by">Daniel Okonkwo</p>
+    </article>
+
+    <article class="post" data-topic="ai">
+      <a class="post-media" href="#"><img src="assets/still-24.jpg" alt="" loading="lazy" onerror="this.closest('.post-media').classList.add('is-empty');this.remove()"></a>
+      <p class="post-meta mono">AI · 29 JAN</p>
+      <h3 class="post-title"><a href="#">Why "cinematic" is a useless search term</a></h3>
+      <p class="post-by">Kenji Sato</p>
+    </article>
+
+    <article class="post" data-topic="craft">
+      <a class="post-media" href="#"><img src="assets/still-19.jpg" alt="" loading="lazy" onerror="this.closest('.post-media').classList.add('is-empty');this.remove()"></a>
+      <p class="post-meta mono">CRAFT · 18 NOV</p>
+      <h3 class="post-title"><a href="#">A treatment is an argument, not a mood board</a></h3>
+      <p class="post-by">Lucia Fernández</p>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<!-- ══ FOOTER ══ -->
+<footer class="footer">
+  <div class="foot-cols">
+    <div>
+      <h4 class="mono dim">USE CASES</h4>
+      <a href="#">Archive</a><a href="#">Visual search</a><a href="#">AI look-up</a>
+      <a href="#">Workflow</a><a href="#">Moodboards</a><a href="#">Reference tool</a>
+      <a href="#">Film stills</a><a href="#">Scene finder</a>
+    </div>
+    <div>
+      <h4 class="mono dim">INDUSTRIES</h4>
+      <a href="#">Advertising</a><a href="#">Music video</a><a href="#">Fashion</a>
+      <a href="#">Director treatment</a><a href="#">Video games</a>
+    </div>
+    <div>
+      <h4 class="mono dim">COMPANY</h4>
+      <a href="#">App</a><a href="#pricing">Pricing</a><a href="#">Journal</a>
+      <a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a>
+    </div>
+    <div>
+      <h4 class="mono dim">ELSEWHERE</h4>
+      <a href="#">Instagram</a><a href="#">X</a><a href="#">LinkedIn</a><a href="#">TikTok</a>
+    </div>
+  </div>
+  <p class="copy mono">© KINO, ALL RIGHTS RESERVED, 2026</p>
+  <div class="foot-mark" aria-hidden="true">Kino</div>
+</footer>
+
+<!-- ══ PERSISTENT SEARCH BAR ══ -->
+<div class="searchbar" role="search">
+  <form class="searchbar-inner" onsubmit="return false">
+    <label class="sr-only" for="q">Search the archive</label>
+    <input id="q" type="search" placeholder="DESCRIBE A FRAME" autocomplete="off">
+    <button type="submit" class="search-go">SEARCH <span aria-hidden="true">⌘/</span></button>
+  </form>
+</div>
+
+<!-- local installs (npm i gsap lenis matter-js) — no CDN dependency -->
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script src="node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+<script src="node_modules/gsap/dist/SplitText.min.js"></script>
+<script src="node_modules/gsap/dist/Flip.min.js"></script>
+<script src="node_modules/lenis/dist/lenis.min.js"></script>
+<script src="node_modules/matter-js/build/matter.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
